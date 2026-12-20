@@ -1,0 +1,26 @@
+DATE,PATIENT,ENCOUNTER,CATEGORY,CODE,DESCRIPTION,VALUE,UNITS,TYPE
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,2345-7,Glucose [Mass/volume] in Serum or Plasma,96.6,mg/dL,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,3094-0,Urea nitrogen [Mass/volume] in Serum or Plasma,13.1,mg/dL,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,2160-0,Creatinine [Mass/volume] in Serum or Plasma,1.9,mg/dL,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,17861-6,Calcium [Mass/volume] in Serum or Plasma,9.3,mg/dL,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,2951-2,Sodium [Moles/volume] in Serum or Plasma,143.0,mmol/L,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,2823-3,Potassium [Moles/volume] in Serum or Plasma,3.9,mmol/L,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,2075-0,Chloride [Moles/volume] in Serum or Plasma,108.1,mmol/L,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,2028-9,Carbon dioxide  total [Moles/volume] in Serum or Plasma,22.7,mmol/L,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,33914-3,Glomerular filtration rate [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)/1.73 sq M,73.8,mL/min/{1.73_m2},numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,5767-9,Appearance of Urine,Cloudy urine (finding),{nominal},text
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,34533-0,Odor of Urine,Urine smell ammoniacal (finding),{nominal},text
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,32167-9,Clarity of Urine,Translucent (qualifier value),{nominal},text
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,5778-6,Color of Urine,Brown color (qualifier value),{nominal},text
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,5792-7,Glucose [Mass/volume] in Urine by Test strip,1.8,mg/dL,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,25428-4,Glucose [Presence] in Urine by Test strip,Urine glucose test = ++ (finding),{nominal},text
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,20505-4,Bilirubin.total [Mass/volume] in Urine by Test strip,0.6,mg/dL,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,5770-3,Bilirubin.total [Presence] in Urine by Test strip,Finding of bilirubin in urine (finding),{nominal},text
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,5797-6,Ketones [Mass/volume] in Urine by Test strip,4.2,mg/dL,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketone test = + (finding),{nominal},text
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,5811-5,Specific gravity of Urine by Test strip,1.0,{nominal},numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,5803-2,pH of Urine by Test strip,6.6,pH,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,5804-0,Protein [Mass/volume] in Urine by Test strip,292.3,mg/dL,numeric
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,20454-5,Protein [Presence] in Urine by Test strip,Urine protein test = ++ (finding),{nominal},text
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,5802-4,Nitrite [Presence] in Urine by Test strip,Nitrite not detected in urine (finding),{nominal},text
+2017-02-11T04:58:26Z,ba419d35-0dfe-8af7-347c-eebf02485a56,ba419d35-0dfe-8af7-4c3e-4442aeb689e7,laboratory,5794-3,Hemoglobin [Presence] in Urine by Test strip,Blood not detected in urine (finding),{nominal},text

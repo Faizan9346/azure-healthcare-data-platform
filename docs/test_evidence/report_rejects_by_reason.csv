@@ -1,0 +1,10 @@
+entity,reject_reason,rows
+encounters,ORPHAN_REF:PATIENT->patients,1
+encounters,NULL_REQUIRED:PATIENT,1
+encounters,DATE_ORDER:STOP<START,1
+observations,DUPLICATE_IN_BATCH,35
+observations,ORPHAN_REF:ENCOUNTER->encounters,1
+patients,INVALID_DATE:BIRTHDATE,1
+patients,DATE_ORDER:DEATHDATE<BIRTHDATE,1
+patients,DUPLICATE_IN_BATCH,1
+patients,NULL_REQUIRED:BIRTHDATE,1

@@ -1,0 +1,8 @@
+{
+  "name": "ls_adls_healthcare",
+  "properties": {
+    "type": "AzureBlobFS",
+    "description": "ADLS Gen2 via the factory's system-assigned managed identity (no keys). Grant the factory identity 'Storage Blob Data Contributor' on the storage account. Replace <storage-account>.",
+    "typeProperties": { "url": "https://<storage-account>.dfs.core.windows.net" }
+  }
+}

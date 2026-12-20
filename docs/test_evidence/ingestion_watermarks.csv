@@ -1,0 +1,17 @@
+entity,file_path,file_size,file_mtime,batch_id,rows,status,ingested_at
+organizations,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/organizations/organizations_batch1.csv,42888,1797682796811,20261219T122303-7ff3a0,254,SUCCESS,2026-12-19 12:23:20.612179+00:00
+providers,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/providers/providers_batch1.csv,50521,1797682796809,20261219T122303-7ff3a0,254,SUCCESS,2026-12-19 12:23:24.917927+00:00
+patients,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/patients/patients_batch1.csv,31342,1797682796791,20261219T122303-7ff3a0,105,SUCCESS,2026-12-19 12:23:26.589720+00:00
+encounters,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/encounters/encounters_batch1.csv,1835765,1797682796794,20261219T122303-7ff3a0,5478,SUCCESS,2026-12-19 12:23:28.602176+00:00
+conditions,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/conditions/conditions_batch1.csv,456936,1797682796796,20261219T122303-7ff3a0,3171,SUCCESS,2026-12-19 12:23:30.263423+00:00
+observations,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/observations/observations_batch1.csv,9076169,1797682796798,20261219T122303-7ff3a0,52615,SUCCESS,2026-12-19 12:23:32.402208+00:00
+medications,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/medications/medications_batch1.csv,807479,1797682796803,20261219T122303-7ff3a0,3123,SUCCESS,2026-12-19 12:23:34.110345+00:00
+procedures,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/procedures/procedures_batch1.csv,3053099,1797682796806,20261219T122303-7ff3a0,14356,SUCCESS,2026-12-19 12:23:35.533220+00:00
+organizations,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/organizations/organizations_batch2.csv,11644,1797683417832,20261219T123018-bef1e0,70,SUCCESS,2026-12-19 12:30:31.959624+00:00
+providers,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/providers/providers_batch2.csv,13912,1797683417830,20261219T123018-bef1e0,70,SUCCESS,2026-12-19 12:30:35.094666+00:00
+patients,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/patients/patients_batch2.csv,8295,1797683417749,20261219T123018-bef1e0,27,SUCCESS,2026-12-19 12:30:36.515950+00:00
+encounters,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/encounters/encounters_batch2.csv,356900,1797683417758,20261219T123018-bef1e0,1075,SUCCESS,2026-12-19 12:30:37.915571+00:00
+conditions,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/conditions/conditions_batch2.csv,86247,1797683417806,20261219T123018-bef1e0,598,SUCCESS,2026-12-19 12:30:39.480033+00:00
+observations,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/observations/observations_batch2.csv,1493876,1797683417798,20261219T123018-bef1e0,8847,SUCCESS,2026-12-19 12:30:41.000364+00:00
+medications,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/medications/medications_batch2.csv,125413,1797683417811,20261219T123018-bef1e0,491,SUCCESS,2026-12-19 12:30:42.603286+00:00
+procedures,file:/home/claude/Azure-Healthcare-Data-Platform/data/landing/procedures/procedures_batch2.csv,541253,1797683417822,20261219T123018-bef1e0,2545,SUCCESS,2026-12-19 12:30:43.687522+00:00

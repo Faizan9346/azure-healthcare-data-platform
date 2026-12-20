@@ -1,0 +1,9 @@
+entity,total_rows,accepted_rows,rejected_rows,superseded_rows,silver_rows
+conditions,4788,4788,0,0,4788
+encounters,8336,8333,3,0,8333
+medications,6049,6049,0,0,6049
+observations,95882,95846,36,0,95846
+organizations,364,314,0,50,314
+patients,148,143,4,1,143
+procedures,17399,17399,0,0,17399
+providers,364,364,0,0,364

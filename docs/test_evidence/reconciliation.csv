@@ -1,0 +1,64 @@
+area,check,expected,actual,status
+source->bronze,organizations: source rows == bronze rows,364,364,PASS
+bronze->silver,organizations: bronze = rejected + superseded + silver (superseded >= 0),True,True,PASS
+silver,organizations: record_key unique,0,0,PASS
+source->bronze,providers: source rows == bronze rows,364,364,PASS
+bronze->silver,providers: bronze = rejected + superseded + silver (superseded >= 0),True,True,PASS
+silver,providers: record_key unique,0,0,PASS
+source->bronze,patients: source rows == bronze rows,148,148,PASS
+bronze->silver,patients: bronze = rejected + superseded + silver (superseded >= 0),True,True,PASS
+silver,patients: record_key unique,0,0,PASS
+source->bronze,encounters: source rows == bronze rows,8336,8336,PASS
+bronze->silver,encounters: bronze = rejected + superseded + silver (superseded >= 0),True,True,PASS
+silver,encounters: record_key unique,0,0,PASS
+source->bronze,conditions: source rows == bronze rows,4788,4788,PASS
+bronze->silver,conditions: bronze = rejected + superseded + silver (superseded >= 0),True,True,PASS
+silver,conditions: record_key unique,0,0,PASS
+source->bronze,observations: source rows == bronze rows,95882,95882,PASS
+bronze->silver,observations: bronze = rejected + superseded + silver (superseded >= 0),True,True,PASS
+silver,observations: record_key unique,0,0,PASS
+source->bronze,medications: source rows == bronze rows,6049,6049,PASS
+bronze->silver,medications: bronze = rejected + superseded + silver (superseded >= 0),True,True,PASS
+silver,medications: record_key unique,0,0,PASS
+source->bronze,procedures: source rows == bronze rows,17399,17399,PASS
+bronze->silver,procedures: bronze = rejected + superseded + silver (superseded >= 0),True,True,PASS
+silver,procedures: record_key unique,0,0,PASS
+log-vs-lake,organizations: logged rejected/silver_rows == lake,"(0, 314)","(0, 314)",PASS
+log-vs-lake,organizations: logged in == accepted + rejected + superseded,364,364,PASS
+log-vs-lake,providers: logged rejected/silver_rows == lake,"(0, 364)","(0, 364)",PASS
+log-vs-lake,providers: logged in == accepted + rejected + superseded,364,364,PASS
+log-vs-lake,patients: logged rejected/silver_rows == lake,"(4, 143)","(4, 143)",PASS
+log-vs-lake,patients: logged in == accepted + rejected + superseded,148,148,PASS
+log-vs-lake,encounters: logged rejected/silver_rows == lake,"(3, 8333)","(3, 8333)",PASS
+log-vs-lake,encounters: logged in == accepted + rejected + superseded,8336,8336,PASS
+log-vs-lake,conditions: logged rejected/silver_rows == lake,"(0, 4788)","(0, 4788)",PASS
+log-vs-lake,conditions: logged in == accepted + rejected + superseded,4788,4788,PASS
+log-vs-lake,observations: logged rejected/silver_rows == lake,"(36, 95846)","(36, 95846)",PASS
+log-vs-lake,observations: logged in == accepted + rejected + superseded,95882,95882,PASS
+log-vs-lake,medications: logged rejected/silver_rows == lake,"(0, 6049)","(0, 6049)",PASS
+log-vs-lake,medications: logged in == accepted + rejected + superseded,6049,6049,PASS
+log-vs-lake,procedures: logged rejected/silver_rows == lake,"(0, 17399)","(0, 17399)",PASS
+log-vs-lake,procedures: logged in == accepted + rejected + superseded,17399,17399,PASS
+referential,encounters.patient -> patients: orphans,0,0,PASS
+referential,encounters.provider -> providers: orphans,0,0,PASS
+referential,encounters.organization -> organizations: orphans,0,0,PASS
+referential,providers.organization -> organizations: orphans,0,0,PASS
+referential,conditions.patient -> patients: orphans,0,0,PASS
+referential,conditions.encounter -> encounters: orphans,0,0,PASS
+referential,observations.patient -> patients: orphans,0,0,PASS
+referential,observations.encounter -> encounters: orphans,0,0,PASS
+referential,medications.patient -> patients: orphans,0,0,PASS
+referential,medications.encounter -> encounters: orphans,0,0,PASS
+referential,procedures.patient -> patients: orphans,0,0,PASS
+referential,procedures.encounter -> encounters: orphans,0,0,PASS
+rules,patients: null birthdate,0,0,PASS
+rules,patients: deathdate < birthdate,0,0,PASS
+rules,encounters: stop < start,0,0,PASS
+privacy,silver.patients has no direct-identifier columns,[],[],PASS
+silver->gold,dim_patient rows == silver.patients rows,143,143,PASS
+silver->gold,fact_encounter rows == silver.encounters rows,8333,8333,PASS
+silver->gold,fact_observation rows == silver.observations rows,95846,95846,PASS
+silver->gold,fact_medication rows == silver.medications rows,6049,6049,PASS
+silver->gold,dim_provider rows == silver.providers rows,364,364,PASS
+gold,fact_encounter.patient_id all in dim_patient,0,0,PASS
+gold,healthcare_kpis encounter_count sum == fact_encounter rows,8333,8333,PASS

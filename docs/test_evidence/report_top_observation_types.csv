@@ -1,0 +1,16 @@
+description,units,observations,numeric_values,avg_value,min_value,max_value
+Pain severity - 0-10 verbal numeric rating [Score] - Reported,{score},2832,2832,3.02,0.0,10.0
+Diastolic Blood Pressure,mm[Hg],2088,2088,75.97,47.0,118.0
+Systolic Blood Pressure,mm[Hg],2088,2088,114.18,57.0,175.9
+Body Weight,kg,1937,1937,64.98,3.2,109.3
+Respiratory rate,/min,1900,1900,14.15,12.0,39.2
+Heart rate,/min,1900,1900,80.3,54.2,196.6
+Body Height,cm,1891,1891,153.91,50.7,190.2
+Tobacco smoking status,,1862,0,,,
+Body mass index (BMI) [Ratio],kg/m2,1763,1763,25.81,13.7,38.8
+DALY,a,1315,1315,1.62,0.0,39.9
+QALY,a,1315,1315,30.38,0.0,81.9
+QOLS,{score},1315,1315,0.93,0.1,1.0
+How often do you see or talk to people that you care about and feel close to [PRAPARE],,1269,0,,,
+Within the last year  have you been afraid of your partner or ex-partner,,1269,0,,,
+Discharged from the U.S. Armed Forces,,1269,0,,,

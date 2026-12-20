@@ -1,0 +1,6 @@
+{
+  "_comment": "Copy to config.json (gitignored). No secrets here: use env vars locally and Key Vault-backed secret scopes on Databricks.",
+  "LAKE_ROOT": "abfss://healthcare@<storage-account>.dfs.core.windows.net",
+  "LANDING_ROOT": "abfss://healthcare@<storage-account>.dfs.core.windows.net/landing",
+  "secret_scope": "kv-healthcare"
+}

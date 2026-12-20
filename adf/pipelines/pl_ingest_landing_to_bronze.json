@@ -1,0 +1,45 @@
+{
+  "name": "pl_ingest_landing_to_bronze",
+  "properties": {
+    "description": "ADLS-to-ADLS parameterised copy: healthcare/landing/<entity>/ -> healthcare/bronze/<entity>/raw/<runId>/. Files are copied byte-for-byte (Binary) so Bronze preserves originals. Databricks Bronze then tracks which files it has already ingested (control/ingestion_watermarks).",
+    "parameters": {
+      "container": { "type": "string", "defaultValue": "healthcare" },
+      "entities": { "type": "array", "defaultValue": ["organizations","providers","patients","encounters","conditions","observations","medications","procedures"] }
+    },
+    "activities": [
+      {
+        "name": "ForEachEntity",
+        "type": "ForEach",
+        "typeProperties": {
+          "items": { "value": "@pipeline().parameters.entities", "type": "Expression" },
+          "isSequential": false,
+          "batchCount": 4,
+          "activities": [
+            {
+              "name": "CopyEntityFiles",
+              "type": "Copy",
+              "policy": { "timeout": "0.00:30:00", "retry": 2, "retryIntervalInSeconds": 30 },
+              "inputs": [ { "referenceName": "ds_adls_binary_folder", "type": "DatasetReference",
+                "parameters": { "container": "@pipeline().parameters.container", "folder": "@concat('landing/', item())" } } ],
+              "outputs": [ { "referenceName": "ds_adls_binary_folder", "type": "DatasetReference",
+                "parameters": { "container": "@pipeline().parameters.container", "folder": "@concat('bronze/', item(), '/raw/', pipeline().RunId)" } } ],
+              "typeProperties": {
+                "source": { "type": "BinarySource", "storeSettings": { "type": "AzureBlobFSReadSettings", "recursive": false, "wildcardFileName": "*.csv" } },
+                "sink": { "type": "BinarySink", "storeSettings": { "type": "AzureBlobFSWriteSettings" } }
+              }
+            },
+            {
+              "name": "FailOnCopyError",
+              "type": "Fail",
+              "dependsOn": [ { "activity": "CopyEntityFiles", "dependencyConditions": [ "Failed" ] } ],
+              "typeProperties": {
+                "message": { "value": "@concat('Copy failed for entity ', item(), ' in run ', pipeline().RunId)", "type": "Expression" },
+                "errorCode": "COPY_FAILED"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

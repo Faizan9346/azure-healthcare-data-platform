@@ -1,0 +1,15 @@
+{
+  "name": "ds_adls_binary_folder",
+  "properties": {
+    "type": "Binary",
+    "linkedServiceName": { "referenceName": "ls_adls_healthcare", "type": "LinkedServiceReference" },
+    "parameters": { "container": { "type": "string" }, "folder": { "type": "string" } },
+    "typeProperties": {
+      "location": {
+        "type": "AzureBlobFSLocation",
+        "fileSystem": { "value": "@dataset().container", "type": "Expression" },
+        "folderPath": { "value": "@dataset().folder", "type": "Expression" }
+      }
+    }
+  }
+}
