@@ -80,3 +80,26 @@ Set `LAKE_ROOT` / `LANDING_ROOT` (env) to point at `abfss://...` paths on Databr
 See `docs/decisions.md` (section "Limitations"). Main ones: not deployed to Azure; Gold is a full rebuild, not
 incremental; Delta schema-evolution policy is documented but only append-with-new-columns on Bronze was exercised in code;
 the dataset is tiny (~100k rows), so no performance claims are made.
+## Results (Windows laptop, 8 GB RAM, synthetic data)
+
+Two landing batches: Synthea run A (123 patients) and run B (20 patients) with deliberately injected defects
+(`tools/make_batch2.py`).
+
+| Entity | Rows loaded (both batches) | Rejected | Superseded | Silver rows |
+|---|---:|---:|---:|---:|
+| conditions | 4,788 | 0 | 0 | 4,788 |
+| encounters | 8,336 | 3 | 0 | 8,333 |
+| medications | 6,049 | 0 | 0 | 6,049 |
+| observations | 95,882 | 36 | 0 | 95,846 |
+| organizations | 364 | 0 | 50 | 314 |
+| patients | 148 | 4 | 1 | 143 |
+| procedures | 17,399 | 0 | 0 | 17,399 |
+| providers | 364 | 0 | 0 | 364 |
+
+- **43 rejected rows** across 9 reason types (`docs/test_evidence/report_rejects_by_reason.csv`). 35 are exact-duplicate
+  observations already present in the raw Synthea output (confirmed independently with pandas). The rest are the
+  defects injected into batch 2: every one was caught with the expected reason code.
+- **Incremental load:** batch 2 ingested only the new files; 1 existing patient (re-sent with a changed city) was
+  updated by MERGE and 20 new patients were inserted.
+- **Reconciliation:** 63 of 63 independent checks pass (`docs/test_evidence/reconciliation.csv`).
+- **Tests:** 8 of 8 pass.
