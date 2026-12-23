@@ -17,3 +17,7 @@ data/rejected/
 !data/sample/*.csv
 .DS_Store
 spark-warehouse/
+
+synthea_out/
+synthea_out2/
+run.log
